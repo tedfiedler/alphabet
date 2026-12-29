@@ -1,0 +1,12 @@
+# Build output
+*.o
+*.sym
+*.gb
+
+# Python
+.venv/
+__pycache__/
+
+# Editor / OS
+.idea/
+.DS_Store
