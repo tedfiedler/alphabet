@@ -10,3 +10,6 @@ __pycache__/
 # Editor / OS
 .idea/
 .DS_Store
+
+# Other
+notes.txt
