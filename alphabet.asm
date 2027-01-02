@@ -62,15 +62,6 @@ Start:
     nop
     jr .forever
 
-; copy bc bytes from de to hl
-CopyBytes:
-    ld a, [de]
-    ld [hl+], a
-    inc de
-    dec bc
-    ld a, b
-    or c
-    jr nz, CopyBytes
-    ret
+INCLUDE "memory.inc"		; provides CopyBytes
 
 INCLUDE "letters.inc"

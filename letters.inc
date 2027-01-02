@@ -262,3 +262,4 @@ LetterZ:
     dw `00000000
 LettersEnd:
     ASSERT (LettersEnd - LetterA) % 16 == 0, "a letter isn't 8 rows"
+    ASSERT LettersEnd - LetterA > 0, "no letters to copy"
